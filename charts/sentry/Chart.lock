@@ -7,7 +7,7 @@ dependencies:
   version: 17.11.3
 - name: kafka
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 29.3.14
+  version: 32.4.3
 - name: clickhouse
   repository: https://sentry-kubernetes.github.io/charts
   version: 4.1.1
@@ -20,5 +20,5 @@ dependencies:
 - name: nginx
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 22.3.9
-digest: sha256:aca8d92fa96fbf467049e7a542d07070d5ab3ab9c411fec988d5b9b620979963
-generated: "2025-12-19T19:18:34.769122271+01:00"
+digest: sha256:83adcc447c0e62813106786ccf3c1f1e54e9896e6630e35ae5a76416a645bccd
+generated: "2026-01-28T15:21:35.02746748Z"
