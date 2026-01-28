@@ -19,6 +19,6 @@ dependencies:
   version: 12.5.1
 - name: nginx
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 22.3.9
-digest: sha256:aca8d92fa96fbf467049e7a542d07070d5ab3ab9c411fec988d5b9b620979963
-generated: "2025-12-19T19:18:34.769122271+01:00"
+  version: 22.4.3
+digest: sha256:9ea3df60f25dbfd387cbae57615a3d67ae05e2eeafcd95a739e8eb5370dea6c9
+generated: "2026-01-28T15:21:11.713102672Z"
